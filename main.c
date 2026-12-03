@@ -7,8 +7,8 @@
 
 #include <stdlib.h>
 
-#define WIDTH 500
-#define HEIGHT 500
+#define WIDTH 1000
+#define HEIGHT 750
 
 #define TITLE "Ping Pong"
 
@@ -126,7 +126,7 @@ void DisplayBall(struct Game * game, int n){
 bool ball_initialised = 0;
 
 #define THETA PI/4
-#define SPEED 5
+#define SPEED 7.5
 
 #define DX  SPEED*cos(THETA)
 #define DY  SPEED*sin(THETA)
@@ -173,10 +173,10 @@ void GAME(struct Game * game){
 	centre_x += dx;
 	centre_y += dy;
 
-	if (centre_x == RADIUS || centre_x == WIDTH - RADIUS){printf("\n\nTouched Side Wall\n\n");}
+	//if (centre_x == RADIUS || centre_x == WIDTH - RADIUS){printf("\n\nTouched Side Wall\n\n");}
 
-	if (centre_y == RADIUS){printf("\n\nTouched Upper Wall\n\n");}
-	if (centre_y == HEIGHT - RADIUS - BREADTH - BOTTOM_MARGIN){printf("\n\nTouched Bottom Bar Wall\n\n");}
+	//if (centre_y == RADIUS){printf("\n\nTouched Upper Wall\n\n");}
+	//if (centre_y == HEIGHT - RADIUS - BREADTH - BOTTOM_MARGIN){printf("\n\nTouched Bottom Bar Wall\n\n");}
 
     }
     SDL_SetRenderDrawColor(game->renderer, 30, 30, 36, 255);
