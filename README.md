@@ -1,5 +1,5 @@
 # Ping-Pong
 This is a ping pong game written in C
 
-Compile As Shown Below
+Compile As Shown Below\n
 gcc -Isrc/include -Lsrc/lib -o <output_file> <file_to_be_compiled> -lSDL3 -lm
